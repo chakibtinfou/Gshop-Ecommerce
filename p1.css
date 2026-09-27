@@ -1,0 +1,254 @@
+body {
+    background-color: white;
+    color: black;
+}
+
+nav {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 10px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    position: sticky; 
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+
+#titre {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #111827;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#titre img {
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+#titre:hover img {
+    transform: rotate(-10deg) scale(1.1); 
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #4b5563;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.25s ease;
+}
+
+nav ul li a:hover {
+    color: #111827;
+    background-color: #f3f4f6;
+}
+
+.filtre {
+    background-color: #ffffff;
+    max-width: 900px;
+    margin: 25px auto 10px auto;
+    padding: 15px 25px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.filtre span {
+    font-weight: 600;
+    color: #374151;
+    font-size: 0.95rem;
+}
+
+.sel, 
+.filtre input[type="number"] {
+    padding: 9px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #f9fafb;
+    color: #111827;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+.filtre input[type="number"] {
+    width: 100px; 
+}
+
+.sel:hover, 
+.filtre input[type="number"]:hover {
+    border-color: #9ca3af;
+}
+
+.sel:focus, 
+.filtre input[type="number"]:focus {
+    border-color: #111827;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.1);
+}
+
+.sel option {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 0.95rem;
+    color: #111827;
+    padding: 10px;
+    background-color: #ffffff;
+}
+
+#cata{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+}
+.proC{
+    border-radius: 5px;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    transition: border-color 0.5s ease ,transform 0.4s ease; 
+    border: 2px solid #e5e7eb;
+    cursor: pointer;
+}
+.proC:hover{
+
+    border-color: #111827;
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px 2px rgba(0, 0, 0, 0.15);
+}
+#ajouter {
+    width: 100%;
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+#ajouter:hover {
+    background-color: #183a84; 
+    transform: scale(1.02);
+}
+.image{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border: 1px solid #e5e7eb;
+    border-radius: 5px;
+    transition: transform 0.4s ease;
+}
+#ajouter:active {
+    transform: scale(0.98); 
+}
+
+#sup{
+    
+    width: 15%;
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+#sup:hover {
+    background-color: #183a84; 
+    transform: scale(1.02);
+}
+
+.qe{
+    width: 30px;
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.qe:hover {
+    background-color: #183a84; 
+    transform: scale(1.02);
+}
+
+#valider{
+    
+    width: 14%;
+    height:50px;
+    background-color: #111827;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+#valider:hover {
+    background-color: #183a84; 
+    transform: scale(1.02);
+}
+
+#pans{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    justify-content: space-between;
+    height: auto;
+    border-radius: 5px;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    transition: border-color 0.5s ease ,transform 0.4s ease; 
+    border: 2px solid #e5e7eb;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+}
+#pans:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 3px 3px 0px rgba(0, 0, 0, 0.15);
+}
+
+@media screen and (max-width: 700px) { 
+    #pan{
+        flex-direction: column;
+        
+    }
+}
+
+.proC:hover .image {
+    transform: scale(1.04);
+}
+#total{
+    display: flex;
+    justify-content: flex-start;
+    justify-content: space-around;
+}

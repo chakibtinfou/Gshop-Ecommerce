@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gshop - Panier</title>
+    <link rel="stylesheet" href="p1.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><h1 id="titre"><img src="logo.png" alt="logo mannette" height="45px" width="40px">Gshop</h1></li>
+            <li><a href="index.html">accueil</a></li>
+            <li><a href="panier.html">votre panier</a></li>
+            <li><a href="contact.html">contact</a></li>
+        </ul>
+    </nav>
+
+    <h2>Votre Panier</h2>
+
+    <div id="contenuPanier"></div>
+
+    <script>
+
+        let cart = JSON.parse(localStorage.getItem("panier")) || [];
+
+        function afficherPanier() {
+            const container = document.getElementById("contenuPanier");
+            container.innerHTML = "";
+
+            if (cart.length === 0) {
+                container.innerHTML = "<h3>Votre panier est vide.</h3>";
+                return;
+            }
+
+            let total = 0;
+
+            cart.forEach(e => {
+                const sousTotal = e.prix * e.quantity;
+                total += sousTotal;
+
+                container.innerHTML += `
+                    <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;" id="pans">
+                        <h3>${e.nom}</h3>
+                        <img src="${e.image}" width="120" height="150" alt="${e.nom}">
+                        <p>Prix: ${e.prix} DH</p>
+                        
+                        <p>
+                            Quantité: 
+                            <button onclick="changerQte(${e.id}, -1)" class="qe">-</button>
+                            <b>${e.quantity}</b>
+                            <button onclick="changerQte(${e.id}, 1)" class="qe">+</button>
+                        </p>
+
+                        <p>Sous-total: ${sousTotal} DH</p>
+                        <button onclick="supprimerItem(${e.id})" id="sup">Supprimer</button>
+                    </div>
+                `;
+            });
+
+            container.innerHTML += `<div id="total"><h1><strong>Total : ${total} DH</strong></h1><button id="valider">valider</button></div>`;
+        }
+
+
+        function changerQte(id, n) {
+            let item = cart.find(e => e.id === id);
+            
+            if (item) {
+                item.quantity += n;
+
+
+                if (item.quantity <= 0) {
+                    cart = cart.filter(e => e.id !== id);
+                }
+
+
+                localStorage.setItem("panier", JSON.stringify(cart));
+                afficherPanier();
+            }
+        }
+
+
+        function supprimerItem(id) {
+            cart = cart.filter(e => e.id !== id);
+            localStorage.setItem("panier", JSON.stringify(cart));
+            afficherPanier();
+        }
+
+        afficherPanier();
+    </script>
+</body>
+</html>
