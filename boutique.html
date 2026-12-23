@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="p1.css">
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><h1 id="titre"><img src="logo.png" alt="logo mannette" height="45px" width="40px">Gshop</h1></li>
+        <div style="display: flex; gap: 10px;">
+            <li><a href="index.html">accueil</a></li>
+             <li><a href="boutique.html">boutique</a></li>
+            <li><a href="panier.html" id="pan">votre panier</a></li>
+            <li><a href="contact.html">contact</a></li>
+            <li><a href="compte.php">👤</a></li>
+        </div>
+    </ul>
+</nav>
+
+    <div>
+        <div class="filtre">
+            <span>filtrage: </span>
+            <select class="sel" id="sel" onchange="filtrer()">
+                <option value="tous">tous</option>
+                <option value="consoles">consoles</option>
+                <option value="games">games</option>
+                <option value="controllers">controllers</option>
+            </select>
+            <span>prix en DH: </span><input type="number" id="prix" min="0" max="10000" step="50" oninput="filtrer()">
+             <span id="ser">🔎︎</span><input type="text" id="rech" class="sel" >
+            
+        </div>
+        <div id="cata"></div>
+    </div>
+
+    <script src="p1.js">
+        
+    </script>
+</body>
+</html>

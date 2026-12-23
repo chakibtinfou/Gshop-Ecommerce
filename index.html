@@ -4,40 +4,95 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="p1.css">
-    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
     <title>Document</title>
 </head>
 <body>
-
-<nav>
+    <nav>
     <ul>
         <li><h1 id="titre"><img src="logo.png" alt="logo mannette" height="45px" width="40px">Gshop</h1></li>
         <div style="display: flex; gap: 10px;">
             <li><a href="index.html">accueil</a></li>
+             <li><a href="boutique.html">boutique</a></li>
             <li><a href="panier.html" id="pan">votre panier</a></li>
             <li><a href="contact.html">contact</a></li>
+            <li><a href="compte.php">👤</a></li>
         </div>
     </ul>
 </nav>
 
-    <div>
-        <div class="filtre">
-            <span>filtrage: </span>
-            <select class="sel" id="sel" onchange="filtrer()">
-                <option value="tous">tous</option>
-                <option value="consoles">consoles</option>
-                <option value="games">games</option>
-                <option value="controllers">controllers</option>
-            </select>
-            <span>prix en DH: </span><input type="number" id="prix" min="0" max="10000" step="50" oninput="filtrer()">
-            
-        </div>
-        <div id="cata"></div>
+<div class="pics" id="firstp">
+    <img src="games-of-2023.jpg">
+    <div class="banner">
+        <h1>NEXT-GEN GAMING & TECH</h1>
+        <p>Découvrez les meilleurs jeux, consoles , controllers</p>
+        <a href="boutique.html" class="btn-hero">Découvrir la Boutique</a>
     </div>
+</div>
 
-    <script src="p1.js"></script>
+<section class="fcon">
+    <div>
+    </div>
+     <div id="catas">
+            <div class="proC" id="mod">
+                <img src="wolverine-PS5.webp" class="image">
+                <h3>wolverine</h3>
+                <p class="prix">800 DH</p>
+                <a href="boutique.html" id="ajouter">Voir dans la boutique</a>
+            </div>
+            <div class="proC" id="mod">
+                <img src="requiem_FINAL.webp" class="image">
+                <h3>control resonant</h3>
+                <p class="prix">700 DH</p>
+                <a href="boutique.html" id="ajouter">Voir dans la boutique</a>
+            </div>
+            <div class="proC" id="mod">
+                <img src="onimusha-way-of-the-sword-premium-deluxe-edition-multilanguage-933491.7.webp" class="image">
+                <h3>onimusha</h3>
+                <p class="prix">700 DH</p>
+                <a href="boutique.html" id="ajouter">Voir dans la boutique</a>
+            </div>
+        </div>
+        <div class="more-btn-box">
+            <a href="boutique.html" class="btn-more">Voir tous les produits ( → )</a>
+        </div>
+</section>
+<section>
+    <div class="pics">
+    <img src="xbox-vs-switch-1644923562r1HdR.jpg">
+    <div class="banner">
+        <h1>Vos consoles préférées au meilleur prix</h1>
+        <p>PlayStation, Xbox, Nintendo Switch : Choisissez votre plateforme et commencez l'aventure."</p>
+        <a href="boutique.html" class="btn-hero">Découvrir la Boutique</a>
+    </div>
+</div>
+         <div id="catas">
+            <div class="proC" id="mod">
+                <img src="series.png" class="image">
+                <h3>xbox series s</h3>
+                <p class="prix">3500 DH</p>
+                <a href="boutique.html" id="ajouter">Voir dans la boutique</a>
+            </div>
+            <div class="proC" id="mod">
+                <img src="ps5.jpg" class="image">
+                <h3>PS5</h3>
+                <p class="prix">5000 DH</p>
+                <a href="boutique.html" id="ajouter">Voir dans la boutique</a>
+            </div>
+            <div class="proC" id="mod">
+                <img src="joy-con.webp" class="image">
+                <h3>joy-cons switch</h3>
+                <p class="prix">400 DH</p>
+                <a href="boutique.html" id="ajouter">Voir dans la boutique</a>
+            </div>
+        </div>
+    <div class="more-btn-box" id="last-btn">
+        <a href="boutique.html" class="btn-more">Voir tous les produits ( → )</a>
+    </div>
+</section>
+<footer>
+    <p><strong>Gshop</strong> — Votre passion gaming au meilleur prix.</p>
+    <p>&copy; 2026 Gshop. Tous droits réservés.</p>
+</footer>
+<script src="p1.js"></script>
 </body>
 </html>

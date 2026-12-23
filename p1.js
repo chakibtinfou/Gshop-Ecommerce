@@ -1,11 +1,11 @@
 const produits = [
-    { id: 1, nom: "ps5", prix: 6000, categorie: "consoles", image: "ps5.jpg" },
+    { id: 1, nom: "ps5", prix: 5000, categorie: "consoles", image: "ps5.jpg" },
     { id: 2, nom: "wolvorine", prix: 800, categorie: "games", image: "wolverine-PS5.webp" },
     { id: 3, nom: "game cube controller", prix: 70, categorie: "controllers", image: "gameC.avif" },
     { id: 4, nom: "onimusha", prix: 700, categorie: "games", image: "onimusha-way-of-the-sword-premium-deluxe-edition-multilanguage-933491.7.webp" },
     { id: 5, nom: "xbox one controller", prix: 300, categorie: "controllers", image: "Microsoft-Xbox-One-Bluetooth-Wireless-Controller-Black_b30e1557-556d-4638-a692-7b42cb425b52_1.3d21d0fb85ffc29ebc3435b2d1bd3d75.avif" },
     { id: 6, nom: "joy-cons", prix: 400, categorie: "controllers", image: "joy-con.webp" },
-    { id: 7, nom: "xbox series s", prix: 4000, categorie: "consoles", image: "series.png" },
+    { id: 7, nom: "xbox series s", prix: 3500, categorie: "consoles", image: "series.png" },
     { id: 8, nom: "control resonant", prix: 700, categorie: "games", image: "requiem_FINAL.webp" },
     { id: 9, nom: "The Steam Controller", prix: 1000, categorie: "controllers", image: "images.jpg" }
 ];
