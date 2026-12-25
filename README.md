@@ -9,6 +9,11 @@ A lightweight gaming e-commerce catalog and cart prototype built with **HTML**, 
 - Shopping cart persistence via `localStorage` under the `panier` key, incrementing `quantity` for duplicate items (`addToCart`)
 - Cart indicator update (`#pan`) on item addition
 
+## Preview
+![](./docs/Screenshot1.png)
+![](./docs/Screenshot2.png)
+![](./docs/Screenshot3.png)
+
 ## Project Structure
 - Catalog data and rendering/filter/cart logic (from your JS script): `produits`, `afficher(liste)`, `filtrer()`, `addToCart(productId)`
 - Local product images referenced directly by filename (e.g., `ps5.jpg`, `wolverine-PS5.webp`, `series.png`)
